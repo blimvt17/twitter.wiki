@@ -1,4 +1,4 @@
-# Welcome to Cloning Twitter
+# Welcome to Twitter Clone
 ## Objectives: 
 - sign up page https://snipboard.io/vMkiKs.jpg
 - log in page https://snipboard.io/Ytes8q.jpg
