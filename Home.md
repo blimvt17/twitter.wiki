@@ -35,6 +35,7 @@ Tweet can be liked by many users (many-to-many)
 User can follow many other users (many-to-many)
 
 **User:**
+```
 user_id (PK)
 username
 email
@@ -44,8 +45,10 @@ location
 website
 created_at
 updated_at
+```
 
 **Tweet:**
+```
 tweet_id (PK)
 user_id (FK)
 content
@@ -55,8 +58,10 @@ Hashtag:
 hashtag_id (PK)
 hashtag_name
 created_at
+```
 
 **Mention:**
+```
 mention_id (PK)
 user_id (FK)
 tweet_id (FK)
@@ -66,8 +71,10 @@ retweet_id (PK)
 user_id (FK)
 tweet_id (FK)
 created_at
+```
 
 **Like:**
+```
 like_id (PK)
 user_id (FK)
 tweet_id (FK)
@@ -77,6 +84,7 @@ follow_id (PK)
 user_id (FK)
 follower_user_id (FK)
 created_at
+```
 
 ## API
 ## Dev history 
